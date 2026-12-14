@@ -1,0 +1,1 @@
+{"swVersion":"1.1","swURL":"https://arduinolimelocker.github.io/iFood1994/EDGE-IFOOD-NEXTION_v1.1.bin"}
