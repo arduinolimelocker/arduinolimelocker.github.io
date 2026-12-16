@@ -1,5 +1,0 @@
-{
-  "swVersion": "2.8",
-  "swMandatory": false,
-  "swURL": "https://arduinolimelocker.github.io/ifood-nre/ifood_2-8.ino.esp32s3.bin" 
-}
